@@ -221,7 +221,7 @@ PROFILES: dict[str, dict[str, str]] = {
     #
     # 挑这三个的另一个理由是快和便宜：正式档一条链 31 分钟、$1.2，
     # 访客不会在网页上等那么久，而且每次点击花的是项目的钱。
-    # glm-4-flash 免费，deepseek flash 是 pro 的八分之一价。
+    # glm-4-flash 免费，deepseek flash 输入价是 pro 的八分之一、输出价四分之一。
     "demo": {
         "anchor": "gpt-5.6-luna",          # A2·B1
         "divergent_a": "deepseek-v4-flash",  # A3·B3
